@@ -1,8 +1,8 @@
-# One Line From a Houseplant That Has Given Up
+# A Houseplant's One-Line Goodbye
 
-Entry: "You can stop talking to me now. I checked out somewhere around March."
+The line: "You can stop talking to me now. I checked out somewhere around March."
 
-Run: `MAKEFUN_OUTPUT_DIR=/output node main.ts` — writes a single 69-character line (plus newline) to `entry.txt` in the output directory.
+Run `MAKEFUN_OUTPUT_DIR=/output node main.ts` and the program puts that 69-character line, plus a newline, into `entry.txt` inside the output directory.
 
 
 [![make.fun · u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22)
